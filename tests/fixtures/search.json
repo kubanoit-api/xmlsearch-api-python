@@ -1,0 +1,188 @@
+[
+  {
+    "word": "что такое seo",
+    "position": 0,
+    "index_size": 104000000,
+    "results_count": 9,
+    "first_page_organic": 9,
+    "ads_count": 13,
+    "wizards_count": 3,
+    "categories_count": 3,
+    "related_queries": [
+      "что такое seo простыми словами",
+      "seo это"
+    ],
+    "results": [
+      {
+        "pos": 1,
+        "serp_pos": 9,
+        "domain": "ru.wikipedia.org",
+        "url": "https://ru.wikipedia.org/wiki/Поисковая_оптимизация",
+        "title": "Поисковая оптимизация — Википедия",
+        "text": "<b>SEO</b> может генерировать…",
+        "cache_url": "https://yandexwebcache.net/yandbtm?text=…",
+        "title_bolds": [],
+        "text_bolds": [
+          "SEO"
+        ],
+        "is_verified": false,
+        "is_main_page": false,
+        "is_featured": false,
+        "is_turbo": true,
+        "is_rich": false,
+        "is_infected": false,
+        "is_dynamic_place": false,
+        "is_filtered": false,
+        "is_duplicate": false,
+        "is_special": true
+      },
+      {
+        "pos": 2,
+        "serp_pos": 10,
+        "domain": "domclick.ru",
+        "url": "https://domclick.ru/arenda/kvartiry",
+        "title": "Аренда квартир — Домклик",
+        "text": "Снять <b>квартиру</b> без посредников…",
+        "cache_url": "https://yandexwebcache.net/yandbtm?text=domclick",
+        "title_bolds": [
+          "Аренда"
+        ],
+        "text_bolds": [
+          "квартиру"
+        ],
+        "is_verified": true,
+        "is_main_page": false,
+        "page": 0,
+        "sitelinks": [
+          {
+            "title": "Однокомнатные",
+            "url": "https://domclick.ru/arenda/kvartiry/1k"
+          },
+          {
+            "title": "Новостройки",
+            "url": "https://domclick.ru/novostroyki"
+          }
+        ],
+        "path": "domclick.ru › arenda/kvartiry",
+        "price": "55 180 ₽",
+        "meta": "1 234 просмотра",
+        "pubdate": "7 часов назад",
+        "pubdate_date": "2026-09-15T15:41:00+03:00",
+        "is_featured": false,
+        "is_turbo": true,
+        "is_rich": false,
+        "is_infected": false,
+        "is_dynamic_place": false,
+        "is_filtered": false,
+        "is_duplicate": false,
+        "is_special": true
+      }
+    ],
+    "ads": [
+      {
+        "block": "top",
+        "pos": 1,
+        "serp_pos": 2,
+        "domain": "example.ru",
+        "url": "https://example.ru/okna/",
+        "title": "Окна от производителя",
+        "text": "Заводские цены на пластиковые окна",
+        "is_dynamic_place": false
+      },
+      {
+        "block": "bottom",
+        "pos": 2,
+        "serp_pos": 40,
+        "domain": "okna2.ru",
+        "url": "",
+        "title": "",
+        "text": "",
+        "is_dynamic_place": false
+      }
+    ],
+    "wizards": [
+      {
+        "type": "MARKET",
+        "side": "LEFT",
+        "serp_pos": 1,
+        "display_name": "Маркет",
+        "details": {
+          "products": [
+            {
+              "title": "Диван-кровать «Жасмин»",
+              "price": "12 790",
+              "shop": "mnogomeb.ru"
+            }
+          ]
+        }
+      },
+      {
+        "type": "AI",
+        "side": "RIGHT",
+        "serp_pos": 26,
+        "display_name": "Алиса (LLM-ответ)",
+        "details": {
+          "text": "<p>SEO (Search Engine Optimization) — это…</p>",
+          "sources": [
+            "https://a.ru/seo",
+            "https://b.ru/seo"
+          ]
+        },
+        "pos": 3,
+        "pos_incl_ads": 7,
+        "in_serp": true
+      }
+    ],
+    "categories": [
+      {
+        "type": "MARKET",
+        "side": "LEFT",
+        "serp_pos": 1,
+        "display_name": "Маркет"
+      },
+      {
+        "type": "IMAGES",
+        "side": "LEFT",
+        "serp_pos": 12,
+        "display_name": "Картинки"
+      },
+      {
+        "type": "AI",
+        "side": "RIGHT",
+        "serp_pos": 26,
+        "display_name": "Алиса (LLM-ответ)"
+      }
+    ],
+    "ai_answer": "<p>SEO (Search Engine Optimization) — это…</p>",
+    "ai_meta": {
+      "footnote_refs": [
+        {
+          "n": 1,
+          "url": "https://a.ru/seo"
+        },
+        {
+          "n": 2,
+          "url": "https://b.ru/seo"
+        }
+      ],
+      "related": [
+        "как стать seo-специалистом"
+      ],
+      "feedback": []
+    },
+    "ai_sources": [
+      "https://a.ru/seo",
+      "https://b.ru/seo"
+    ],
+    "misspell": {
+      "source": "yandex",
+      "source_query": "что такое seo",
+      "fixed": "что такое seo",
+      "message": "Исправлена опечатка в слове «seoо»"
+    },
+    "future_field": {
+      "kept": true
+    },
+    "easter_egg": null
+  }
+]

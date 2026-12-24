@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<yandexsearch version="1.0">
+  <request>
+    <query>пластиковые окна</query>
+    <page>0</page>
+    <groupings><groupby attr="d" mode="deep" groups-on-page="10" docs-in-group="1"/></groupings>
+  </request>
+  <response date="20260730T041500">
+    <found priority="all">10</found>
+    <results>
+      <grouping attr="d" mode="deep" groups-on-page="10" docs-in-group="1">
+        <page first="1" last="10">0</page>
+        <group>
+          <doccount>1</doccount>
+          <doc id="1">
+            <url>https://www.mosokna.ru/</url>
+            <domain>www.mosokna.ru</domain>
+            <title>Пластиковые окна от производителя в Москве</title>
+            <passages><passage>Устанавливаем пластиковые окна и балконные двери…</passage></passages>
+            <sitelinks><sitelink><title>Цены</title><url>https://www.mosokna.ru/ceny</url></sitelink></sitelinks>
+            <pubDate date="2026-09-15T15:41:00+03:00">7 часов назад</pubDate>
+          </doc>
+        </group>
+        <group>
+          <doccount>1</doccount>
+          <doc id="2">
+            <url>https://example.com/okna/?a=1&amp;b=2</url>
+            <domain>example.com</domain>
+            <title>Окна &lt;b&gt;со скидкой&lt;/b&gt;</title>
+            <passages><passage>Замер бесплатно</passage></passages>
+          </doc>
+        </group>
+      </grouping>
+    </results>
+  </response>
+</yandexsearch>

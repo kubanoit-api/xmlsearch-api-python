@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<batch>
+  <item query="пластиковые окна">
+    <yandexsearch version="1.0">
+      <response date="20260730T041500">
+        <found priority="all">10</found>
+        <results>
+          <grouping attr="d" mode="deep" groups-on-page="10" docs-in-group="1">
+            <group><doccount>1</doccount><doc id="1"><url>https://www.mosokna.ru/</url><domain>www.mosokna.ru</domain></doc></group>
+          </grouping>
+        </results>
+      </response>
+    </yandexsearch>
+  </item>
+  <item query="купить велосипед">
+    <error code="500">Не удалось снять выдачу</error>
+  </item>
+  <item query="ремонт холодильников">
+    <yandexsearch version="1.0">
+      <response date="20260730T041500">
+        <found priority="all">3</found>
+      </response>
+    </yandexsearch>
+  </item>
+</batch>

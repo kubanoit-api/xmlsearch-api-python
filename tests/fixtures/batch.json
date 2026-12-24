@@ -1,0 +1,60 @@
+[
+  {
+    "word": "пластиковые окна",
+    "position": 0,
+    "index_size": 12000000,
+    "results_count": 10,
+    "first_page_organic": 10,
+    "ads_count": 4,
+    "wizards_count": 1,
+    "categories_count": 1,
+    "related_queries": ["пластиковые окна купить"],
+    "results": [
+      {
+        "pos": 1,
+        "serp_pos": 5,
+        "domain": "www.mosokna.ru",
+        "url": "https://www.mosokna.ru/",
+        "title": "Пластиковые окна от производителя в Москве",
+        "text": "Устанавливаем <b>пластиковые окна</b> и балконные двери…",
+        "cache_url": "https://yandexwebcache.net/mosokna",
+        "title_bolds": ["Пластиковые окна"],
+        "text_bolds": ["пластиковые окна"],
+        "is_verified": false,
+        "is_main_page": true
+      }
+    ],
+    "ads": [
+      {
+        "block": "top",
+        "pos": 1,
+        "serp_pos": 1,
+        "domain": "example.ru",
+        "url": "https://example.ru/okna/",
+        "title": "Окна со скидкой 50%",
+        "text": "Замер бесплатно"
+      }
+    ],
+    "wizards": [],
+    "categories": [{"type": "IMAGES", "side": "LEFT", "serp_pos": 12, "display_name": "Картинки"}],
+    "ai_answer": null,
+    "ai_sources": []
+  },
+  {
+    "word": "купить велосипед",
+    "error_code": 500,
+    "error": "Не удалось снять выдачу"
+  },
+  {
+    "word": "ремонт холодильников",
+    "position": 0,
+    "results_count": 3,
+    "first_page_organic": 3,
+    "pages_fetched": 2,
+    "results": [
+      {"pos": 1, "serp_pos": 4, "domain": "holod.ru", "url": "https://holod.ru/", "title": "Ремонт холодильников", "text": "…", "page": 0},
+      {"pos": 2, "serp_pos": 5, "domain": "remont.ru", "url": "https://remont.ru/", "title": "Ремонт на дому", "text": "…", "page": 0},
+      {"pos": 3, "serp_pos": 12, "domain": "master.ru", "url": "https://master.ru/", "title": "Мастера по вызову", "text": "…", "page": 1}
+    ]
+  }
+]
