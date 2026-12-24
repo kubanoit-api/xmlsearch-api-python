@@ -37,10 +37,6 @@ asyncio.run(main())
 
 `send()` decodes into the models in `models`, `send_json()` returns the raw array, `send_xml()` the XML body. Every builder takes extra parameters with `.param()`.
 
-## Errors
-
-`ApiError` (`code`, `message`) for API errors — `UnauthorizedError` (100), `FetchFailedError` (500, the limit is not spent) — `HttpError` for non-2xx answers, `TransportError`, `DecodeError`. 429, 502, 503, code 500 and timeouts are retried.
-
 ## Development
 
 ```bash
