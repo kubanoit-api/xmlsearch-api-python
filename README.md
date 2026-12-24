@@ -35,8 +35,6 @@ async def main():
 asyncio.run(main())
 ```
 
-`send()` decodes into the models in `models`, `send_json()` returns the raw array, `send_xml()` the XML body. Every builder takes extra parameters with `.param()`.
-
 ## Development
 
 ```bash
